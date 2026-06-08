@@ -1,0 +1,20 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Frostbyte generated mock roots and test outputs
+tests/mock_root/
+*.html
+tests/debug_output.txt
+.idea/
+.vscode/
